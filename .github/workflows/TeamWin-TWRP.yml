@@ -93,7 +93,7 @@ jobs:
         curl -s https://raw.githubusercontent.com/mrx7014/Servers-Setup-Script/refs/heads/master/setup.sh | bash
         
     - name: Install OpenJDK
-      uses: actions/setup-java@v4
+      uses: actions/setup-java@v5
       with:
         distribution: 'zulu'
         java-version: '8'
